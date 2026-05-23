@@ -1,1 +1,1 @@
-just install it raw
+just install it as zip

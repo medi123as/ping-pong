@@ -1,1 +1,1 @@
-# ping-pong
+just install it raw
